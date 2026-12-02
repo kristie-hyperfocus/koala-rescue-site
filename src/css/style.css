@@ -102,8 +102,13 @@ a:hover {
   font-weight: 700;
   color: var(--dark-green);
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.5rem;
+}
+
+.nav__logo img {
+  display: block;
+  width: auto;
 }
 
 .nav__logo span {

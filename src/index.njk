@@ -252,13 +252,19 @@ permalink: index.html
           <span class="material-symbols-outlined role-card__icon">campaign</span>
           <h3>Spread the word</h3>
           <p>Know someone who should volunteer? Help us reach people in our community who care about koalas. Volunteers must be over 18 years old.</p>
-          <a href="https://www.facebook.com/koalarescuebrisbanesouth/" target="_blank" rel="noopener" class="btn">Follow us on Facebook</a>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+            <a href="https://www.facebook.com/koalarescuebrisbanesouth/" target="_blank" rel="noopener" class="btn">Follow us on Facebook</a>
+            <a href="https://www.instagram.com/koalarescuebrisbanesouthinc/" target="_blank" rel="noopener" class="btn">Follow us on Instagram</a>
+          </div>
         </div>
         <div class="role-card">
           <span class="material-symbols-outlined role-card__icon">notifications</span>
           <h3>Stay updated</h3>
           <p>Follow our journey. Learn about rescues, volunteer stories and how we're making a difference for koalas in Brisbane's southern suburbs.</p>
-          <a href="https://www.facebook.com/koalarescuebrisbanesouth/" target="_blank" rel="noopener" class="btn">Join our community</a>
+          <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+            <a href="https://www.facebook.com/koalarescuebrisbanesouth/" target="_blank" rel="noopener" class="btn">Join our community</a>
+            <a href="https://www.instagram.com/koalarescuebrisbanesouthinc/" target="_blank" rel="noopener" class="btn">Follow on Instagram</a>
+          </div>
         </div>
       </div>
     </div>
@@ -287,7 +293,11 @@ permalink: index.html
           <div class="map-facebook">
             <div class="map-facebook__header">
               <h3>From our Facebook page</h3>
-              <a href="https://www.facebook.com/koalarescuebrisbanesouth/" target="_blank" rel="noopener">Follow us</a>
+              <span>
+                <a href="https://www.facebook.com/koalarescuebrisbanesouth/" target="_blank" rel="noopener">Follow us</a>
+                &middot;
+                <a href="https://www.instagram.com/koalarescuebrisbanesouthinc/" target="_blank" rel="noopener">Instagram</a>
+              </span>
             </div>
             {% for post in facebookPosts %}
             <a class="fb-post" href="{{ post.permalinkUrl }}" target="_blank" rel="noopener">
